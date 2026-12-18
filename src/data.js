@@ -23,9 +23,9 @@ export const PROFILE = {
   name: "ana caroline vieira",
   fullName: "Ana Caroline Monteiro Vieira Pinto",
   role: "Software Engineer",
-  roleCv: "Desenvolvedora de Software Jr. (Full Stack / Back-end)",
+  roleCv: "Engenheira de Software | Desenvolvedora Full Stack",
   location: "Santarém · Pará · BR",
-  tagline: "construindo sistemas e apps escaláveis, plataformas SaaS, sistemas distribuídos, integrações, IA & automações.",
+  tagline: "construindo apps web e mobile, plataformas SaaS, integrações de sistemas, IA & automações.",
   email: "anacvieira1415@gmail.com",
   phone: "+55 (93) 99124-9533",
 };
@@ -39,51 +39,67 @@ export const LINKS = [
 
 export const STACK = [
   "TypeScript", "JavaScript", "React", "Next.js", "Node.js",
-  "Java", "Spring Boot", "PostgreSQL", "REST APIs", "Git", "Linux", "Docker", "Kanban",
+  "Flutter", "Java", "Spring Boot", "PostgreSQL", "Redis", "REST APIs",
+  "AWS", "Docker", "n8n", "Git", "Linux", "Kanban",
 ];
 
 export const EXPERIENCE = [
   {
+    id: "carolliie",
+    company: "carolliie (Freelance)",
+    role: "Engenheira de Software",
+    period: "set/2026 — atual",
+    now: true,
+    summary: "Sistemas web, mobile e backend, dos requisitos ao deploy.",
+    bullets: [
+      "Desenvolvimento e manutenção de sistemas full stack com TypeScript, React, Next.js, Node.js e PostgreSQL.",
+      "Contribuição para o Antichurn, plataforma SaaS de retenção de clientes para provedores de internet que monitora mais de 23 mil clientes com 18 indicadores de risco.",
+      "Integração de sistemas por meio de APIs REST e automação de processos com n8n e ferramentas de IA.",
+    ],
+    tags: ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "IA"],
+  },
+  {
     id: "zum",
     company: "Zum Telecom",
-    role: "Desenvolvedora de Software",
+    role: "Desenvolvedora de Software Júnior",
     period: "mai/2026 — set/2026",
-    now: true,
-    summary: "Sistemas para provedores de internet — ISP, ERP e CRM.",
+    summary: "Plataformas SaaS para provedores de internet: retenção, indicações, BI e experiência do cliente.",
     bullets: [
-      "Desenvolvimento e manutenção de soluções ISP, ERP e CRM com foco em automação de processos e otimização operacional.",
-      "Levantamento de requisitos, modelagem, arquitetura e implementação de funcionalidades para sistemas escaláveis e intuitivos.",
-      "Automação de serviços, integração de processos e ampliação da presença digital dos clientes — melhorando experiência e conversão.",
-      "Colaboração com equipes multidisciplinares no planejamento, testes e evolução contínua das aplicações.",
+      "Desenvolvimento full stack de plataformas SaaS com mais de 12 mil clientes ativos, usando TypeScript, React, Node.js, PostgreSQL e Redis.",
+      "Contribuição para o Antichurn, que ajudou um provedor a reduzir os cancelamentos em 18% em cinco meses.",
+      "Desenvolvimento do Mais Indica, plataforma de indicações com 283 leads, 211 conversões e R$ 23.173 em receita.",
+      "Desenvolvimento do IntelliBI, com dashboards financeiros, operacionais, de inadimplência e churn, e do MonitoraCX, de monitoramento da experiência do cliente com IA.",
+      "Integrações com ERPs (IXC Soft e SGP), plataformas de pagamento e APIs de comunicação via APIs REST.",
+      "Automação de processos com n8n e Evolution API e regras de análise de risco, reduzindo 91% do trabalho manual.",
     ],
-    tags: ["ISP", "ERP", "CRM", "Automação"],
+    tags: ["React", "Node.js", "PostgreSQL", "Redis", "ERP", "n8n"],
   },
   {
     id: "lugenius",
     company: "Lugenius",
-    role: "Estagiária — Soluções em Tecnologia",
+    role: "Desenvolvedora Web (estágio)",
     period: "mar/2024 — mar/2026",
-    summary: "Interfaces web responsivas e interativas, foco em UI/UX.",
+    summary: "Aplicações web responsivas e integrações. Estagiária de Desenvolvimento Web até out/2024.",
     bullets: [
-      "Desenvolvimento de interfaces web responsivas e interativas para uma melhor experiência do usuário.",
-      "Aplicação de boas práticas de UI/UX para otimizar navegação e usabilidade.",
-      "Implementação de funcionalidades e consumo de APIs RESTful, integrando sistemas.",
-      "HTML, CSS, JavaScript, WordPress, React e Git em equipes multidisciplinares.",
+      "Desenvolvimento e manutenção de aplicações web responsivas com HTML, CSS, JavaScript, React e WordPress.",
+      "Implementação de mais de 20 interfaces a partir de protótipos, com foco em UI/UX, responsividade e acessibilidade.",
+      "Integração com APIs REST, conectando interfaces a serviços externos e sistemas existentes, com PostgreSQL e n8n.",
+      "Participação em code reviews e correção de bugs, com versionamento em Git e GitHub.",
     ],
-    tags: ["React", "WordPress", "APIs", "UI/UX", "Git"],
+    tags: ["React", "JavaScript", "WordPress", "APIs REST", "Git"],
   },
   {
     id: "ufopa",
     company: "UFOPA",
-    role: "Voluntária — Amazônibus (PIAPE)",
+    role: "Desenvolvedora Voluntária — Amazonibus (PIAPE)",
     period: "fev/2025 — dez/2025",
-    summary: "App de gestão de transporte e rastreamento de veículos.",
+    summary: "Sistema web para gestão de requisições de transporte institucional.",
     bullets: [
-      "Desenvolvimento de funcionalidades para gestão de transporte universitário e rastreamento de veículos, melhorando a mobilidade dos estudantes.",
-      "Levantamento de requisitos, prototipagem e implementação de sistemas alinhados às necessidades da universidade.",
-      "Otimização do fluxo de informações e do acesso aos recursos de transporte.",
+      "Desenvolvimento de interfaces e funcionalidades com React, TypeScript, Vite e Tailwind CSS, usando componentes reutilizáveis.",
+      "Integração do frontend com APIs utilizando Axios.",
+      "Levantamento de requisitos e prototipagem no Figma.",
     ],
-    tags: ["Mobilidade", "Tracking", "Prototipagem"],
+    tags: ["React", "TypeScript", "Tailwind CSS", "Figma"],
   },
 ];
 
@@ -113,6 +129,9 @@ export const STACK_ICONS = {
   "Google Cloud": "googlecloud",
   Flutter: "flutter",
   Docker: "docker",
+  Redis: "redis",
+  AWS: "amazonwebservices",
+  n8n: "n8n",
   HTML: "html5",
   PHP: "php",
   Laravel: "laravel",
@@ -123,7 +142,6 @@ export const STACK_ICONS = {
   JetEngine: "wordpress",
 };
 
-
 const RAW_PROJECTS = [
   {
     id: "antichurn",
@@ -133,14 +151,14 @@ const RAW_PROJECTS = [
     seed: 2.4,
     year: "2026",
     tagline:
-      "23.308+ clientes monitorados e 18 indicadores de risco de churn.",
+      "+23k clientes monitorados e +18 indicadores de risco de churn.",
     overview:
       "Plataforma SaaS de inteligência de dados e prevenção de churn para provedores de internet (ISPs). A solução monitora mais de 23.308 clientes distribuídos entre diferentes instâncias e bases ativas, integrando dados comerciais, financeiros e operacionais de ERPs. Utiliza 18 indicadores de risco para identificar clientes com maior probabilidade de cancelamento, automatizar alertas e apoiar estratégias de retenção. Reúne dashboards analíticos, gestão de atendimentos e fluxos operacionais para transformar dados em ações preventivas.",
     role:
       "Desenvolvimento e evolução da plataforma, implementação de regras de negócio, integrações ERP, APIs, automações, dashboards e funcionalidades de retenção.",
     features: [
-      "Mais de 23.308 clientes monitorados em bases ativas",
-      "18 indicadores para identificação de risco de churn",
+      "+23.3k clientes monitorados em bases ativas",
+      "+18 indicadores para identificação de risco de churn",
       "Integrações com ERPs como SGP e IXC Soft",
       "Análise de inadimplência, satisfação e comportamento",
       "Monitoramento de instabilidade e qualidade de conexão",
